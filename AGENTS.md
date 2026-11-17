@@ -146,3 +146,5 @@ bun run sites:dev            # the four sites only, /api/* proxied to :8790
 ## Results
 
 Write experiment results to `docs/results/YYYY-MM-DD-<topic>.md`. Include the command, the seed, the model, the request settings, the sample size, and confidence intervals or significance tests for small differences. Say what is hand-written and what is generated.
+
+For shared documentation tools and cross-repository handoffs, follow [agent.md](agent.md).
